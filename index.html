@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>🌟 Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🌈 Flashcard Quiz App</h1>
+
+    <section class="add-card">
+      <h2>Add a Flashcard</h2>
+      <input type="text" id="question" placeholder="Enter your question here">
+      <input type="text" id="answer" placeholder="Enter the answer">
+      <button onclick="addFlashcard()">➕ Add Flashcard</button>
+    </section>
+
+    <section class="flashcard-section">
+      <h2>Your Flashcards</h2>
+      <div id="flashcards"></div>
+    </section>
+
+    <section class="quiz-section">
+      <h2>Quiz Yourself!</h2>
+      <button onclick="startQuiz()">🎯 Start Quiz</button>
+      <div id="quiz"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
